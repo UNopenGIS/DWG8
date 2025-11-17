@@ -1,0 +1,38 @@
+site_name: "DWG8: Open-source Implementation of IGIF"
+site_url: https://unopengis.github.io/
+nav:
+  - Home: index.md
+  - objetive.md
+  - product.md
+  - indicators.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+
+theme:
+  name: 'material'
+  logo: assets/images/logo.png
+  favicon: assets/images/favicon.ico
+  icon:
+    previous: fontawesome/solid/angle-left
+    next: fontawesome/solid/angle-right
+    repo: fontawesome/brands/github
+  features:
+    - search.suggest
+    - navigation.footer
+
+plugins:
+  - search
+
+extra:
+  homepage: https://unopengis.github.io/
+  analytics:
+    provider: google
+    property: G-HY630BB443
+
+repo_url: https://github.com/UNopenGIS/DWG8
+
+
+  
